@@ -1,0 +1,6 @@
+{
+  "name": "Smart Kids Academy",
+  "description": "An interactive, playful, and gamified educational app for children with structured courses in Mathematics, English, Quran, and Science, complete with progress trackers, awards, an interactive world map of students, and direct sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
